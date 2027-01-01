@@ -42,3 +42,4 @@ xfuser>=0.4.4,<0.5
 kernels
 hf_transfer
 pytest
+ultralytics
